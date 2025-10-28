@@ -1,0 +1,121 @@
+# -----------------------------
+# Visual Studio (VS2022 C/C++)
+# -----------------------------
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.opendb
+
+# 解决方案/项目的用户局部配置
+*.vcxproj.user
+
+# -----------------------------
+# 构建产物与中间文件
+# -----------------------------
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Bb]uild/
+ipch/
+*.ipch
+
+# 常见平台输出目录
+x64/
+x86/
+Win32/
+ARM/
+ARM64/
+
+# 编译中间产物（不屏蔽 .lib/.dll，避免误伤第三方库）
+*.obj
+*.iobj
+*.pdb
+*.ipdb
+*.idb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.pch
+*.pchi
+*.sbr
+*.tlh
+*.tli
+*.tmp
+*.tmp_proj
+*.cache
+*.log
+*.msscci
+*.res
+*.rsp
+
+# -----------------------------
+# CMake（如用的话）
+# -----------------------------
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+CMakeScripts/
+Testing/
+compile_commands.json
+install_manifest.txt
+Makefile
+cmake_install.cmake
+
+# -----------------------------
+# Qt 生成物（如用 Qt）
+# -----------------------------
+*.pro.user
+*.pri.user
+*.qmake.stash
+*.qmake.cache
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# -----------------------------
+# NuGet / vcpkg（按需）
+# -----------------------------
+packages/
+*.nupkg
+*.nuget.props
+*.nuget.targets
+
+# vcpkg（若把 vcpkg 放进仓库根目录）
+vcpkg_installed/
+buildtrees/
+downloads/
+
+# -----------------------------
+# Profiler / 覆盖率 / 转储
+# -----------------------------
+*.coverage
+*.coveragexml
+*.psess
+*.vsp
+*.vsps
+*.vspx
+*.dmp
+
+# -----------------------------
+# 操作系统杂项
+# -----------------------------
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+
+# -----------------------------
+# 压缩包（若你需要提交发行包可删掉本段）
+# -----------------------------
+*.zip
+*.7z
+*.tar
+*.gz
